@@ -1,8 +1,17 @@
 # Wymagania
 
 ### Funkcjonalne
+* Obliczanie dziennego zapotrzebowania kalorycznego
+* Rejestracja i logowanie użytkowników
+* Dodawanie posiłków oraz produktów do dziennika kalorii
+* Dodawanie i usuwanie produktów z listy zakupów
+* Responsywność aplikacji
 
 ### Niefunkcjonalne
+* Wydajność
+* Bezpieczeństwo
+* Użyteczność
+* Utrzymywalność
 
 # Technologia
 * Frontend: JavaScript, HTML, CSS
